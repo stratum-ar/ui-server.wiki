@@ -1,6 +1,4 @@
-# UI Server Info
-
-## Request structure
+# Request structure
 
 The UI server will be accepting connections on **TCP port 50666**. The content of a single request is formatted using the following template:
 
@@ -17,7 +15,7 @@ The UI server will be accepting connections on **TCP port 50666**. The content o
 
 Multiple-byte elements are stored in **big-endian** order. In case of any errors in the data (unknown operation, lack of separators, etc.), the entire request is discarded and no changes are reflected in the displayed graphics.
 
-### Command structure
+## Command structure
 
 | Length (B) | Value | Description |
 |-|-|-|
