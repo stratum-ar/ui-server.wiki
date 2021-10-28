@@ -6,7 +6,7 @@ All numbers are **unsigned integers** in **big-endian** order unless specified o
 
 ## `Color`
 
-The Color data type specifies a single 16-bit color value, with channel bits laid out in the following order: `0000bbbb rrrrrgg`
+The Color data type specifies a single 16-bit color value, with channel bits laid out in the following order: `0000bbbb rrrrrggg`
 
 ## `String`
 
