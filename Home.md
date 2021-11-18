@@ -5,7 +5,6 @@ The UI server will be accepting connections on **TCP port 50666**. The content o
 | Length (B) | Value | Description |
 |-|-|-|
 | 1 | `n` | **Number of drawing commands (max. 255)** |
-| 2 | `size` | **Command section length (commands and separators)** |
 | ? | ? | Drawing command #1 |
 | 1 | `01h` | **Command separator** |
 | ? | ? | Drawing command #2 |
